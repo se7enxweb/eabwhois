@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/eabwhois",
+    "description": "eZ Publish legacy extension providing an interface to whois servers.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/eabwhois",
+    "authors": [
+        {
+            "name": "eab-dev",
+            "homepage": "https://github.com/eab-dev",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/eabwhois/issues",
+        "source": "https://github.com/se7enxweb/eabwhois"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "eabwhois",
+        "exponential-extension-name": "eabwhois",
+        "ezpublish-legacy-extension-name": "eabwhois"
+    }
+}

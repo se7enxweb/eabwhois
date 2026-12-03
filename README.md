@@ -84,3 +84,5 @@ Example Ajax call to write information into an element `<div id="whoisfeedback">
 				$("#whoisfeedback").append( '<p><b>Warning:</b> ' + ezp_data.content.warning + '</p>' );
 		}
 	}
+
+**Official status:** Officially Approved for Exponential 6.
